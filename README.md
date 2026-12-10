@@ -16,3 +16,5 @@ next try for badge.
 Pair Programming Test
 
 This change was made collaboratively!
+
+new day new try for pair extraordinaire badge.
