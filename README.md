@@ -1,2 +1,2 @@
-initially repo was a testing work only.
-now most of it is done. 
+final commit.
+might delete this repo later.
